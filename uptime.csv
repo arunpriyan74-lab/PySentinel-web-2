@@ -1,0 +1,7 @@
+time,url,status_code,response_ms,status
+2026-12-20 10:41:49,https://example.com,200,765,OK
+2026-12-20 10:41:49,https://www.python.org,200,559,OK
+2026-12-20 10:41:50,https://github.com,200,869,OK
+2026-12-20 10:41:51,https://www.wikipedia.org,403,664,FAIL
+2026-12-20 10:41:52,https://httpbin.org/status/404,404,1196,FAIL
+2026-12-20 10:41:52,https://this-site-does-not-exist-xyz123.com,,,FAIL

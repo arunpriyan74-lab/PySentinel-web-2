@@ -1,0 +1,12 @@
+{
+  "timeout": 5,
+  "slow_ms": 1500,
+  "sites": [
+    "https://example.com",
+    "https://www.python.org",
+    "https://github.com",
+    {"url": "https://www.wikipedia.org", "expected_text": "Wikipedia"},
+    "https://httpbin.org/status/404",
+    "https://this-site-does-not-exist-xyz123.com"
+  ]
+}

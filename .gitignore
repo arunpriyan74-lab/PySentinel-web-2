@@ -1,0 +1,4 @@
+uptime.csv
+__pycache__/
+venv/
+.venv/
